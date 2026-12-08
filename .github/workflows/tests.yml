@@ -9,7 +9,7 @@ permissions:
 
 jobs:
   test:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04  # Python 3.9 has no prebuilt runtime on ubuntu-latest (26.04) as of Dec 2026
     strategy:
       fail-fast: false
       matrix:
