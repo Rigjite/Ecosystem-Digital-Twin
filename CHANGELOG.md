@@ -1,5 +1,15 @@
 # ecosystem-digital-twin — Changelog
 
+## Unreleased — 2026-12-07 (documentation only)
+
+- README (EN/RU): the indicator catalogue count corrected to the current
+  `references/indicators.md` — 413 rows in 29 sections (397 indicator entries
+  and 16 cross-references; 17 thematic and 12 ecosystem sections); it read
+  "~200 indicators in 19 sections" from before the v2.8 expansion. The
+  scripts table now lists `scripts/fetch_satellite.py` (17 scripts, as in
+  `references/scripts.md`). No change to code, method or tests; the v2.8
+  release and its DOI are unchanged.
+
 ## v2.8 — 2026-10-28
 
 - Zenodo DOI for v2.8: 10.5281/zenodo.23751220 (GitHub release v2.8, 2026-10-28; record published 2026-10-29 UTC). README (EN/RU) and CITATION.cff now cite it.

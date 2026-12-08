@@ -130,10 +130,11 @@ threshold or fails to beat a naive baseline.
   open-first data inventory → state model → calibration and validation →
   monitoring, assimilation, and standing verification → improvement
   scenarios → deliverable as a provenance package.
-- **A tiered indicator catalogue** (~200 indicators in 19 sections, from
-  climate drivers and the hydrometric panel to sanitary microbiology, fauna by
-  taxon, and pressure–response indicators), each with a tier and a named
-  threshold anchor.
+- **A tiered indicator catalogue** (413 rows in 29 sections: 397 indicator
+  entries and 16 cross-references; 17 thematic sections, from climate drivers
+  and the hydrometric panel to sanitary microbiology, fauna by taxon, and
+  pressure–response indicators, plus 12 ecosystem sections, from cryosphere to
+  non-peat wetlands), each with a tier and a named threshold anchor.
 - **An evidence layer** routed across PubMed / PMC, Europe PMC, OpenAlex,
   Crossref, and regional-language sources: standards first, abstracts screen,
   full text decides, transferability is checked.
@@ -154,6 +155,7 @@ threshold or fails to beat a naive baseline.
 
 | Script | Phase | What it enforces |
 |---|---|---|
+| `scripts/fetch_satellite.py` | 1 | Satellite scene search on the Planetary Computer or Copernicus Data Space STAC (Sentinel-2, Landsat, Sentinel-1) with optional NDVI; a dated manifest and a virtual-sensor registration; a failure is loud, never silent |
 | `scripts/qc_series.py` | 1 | Data quality gate: range, rate, stuck sensor, duplicates, gaps, neighbor station, change point; flags only, never edits |
 | `scripts/evidence_search.py` | 1–5 | Literature retrieval across PubMed, Europe PMC, OpenAlex, Crossref; normalized JSON |
 | `scripts/trend_test.py` | 1–2 | Mann–Kendall / Sen slope per segment between registered breaks; seasonal Kendall; Hamed–Rao correction for autocorrelation |
